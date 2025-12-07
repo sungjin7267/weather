@@ -80,3 +80,21 @@ button {
     cursor: pointer;
 }
 
+/* 섹션 제목 + 내용 중앙 정렬 */
+header,
+.section,
+footer {
+    text-align: center;
+}
+
+/* 검색창 가운데 정렬 */
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+/* 카드 UI 글자 중앙 정렬 */
+.card {
+    text-align: center;
+}
