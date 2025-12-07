@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Pretendard", sans-serif;
+    background-size: cover;
+    background-position: center;
+    transition: background 0.4s ease-in-out;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+.search-box {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input {
+    padding: 8px;
+    width: 200px;
+    border-radius: 5px;
+    outline: none;
+}
+
+button {
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.current-weather, .forecast, .recent-search {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.weather-card {
+    margin: 0 auto;
+    padding: 20px;
+    width: 250px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.hidden {
+    display: none;
+}
+
+.error {
+    color: red;
+    font-size: 14px;
+}
+
+.forecast-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.forecast-card {
+    width: 100px;
+    padding: 10px;
+    background: rgba(255,255,255,0.8);
+    border-radius: 8px;
+}
+
+.recent-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.recent-btn {
+    background: #e3e3e3;
+    padding: 7px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
